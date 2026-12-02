@@ -2,9 +2,7 @@
 
 PC overlay for **ROB RUN** — God Mode, Infinite Health, Never Wanted, Infinite Money. 26 options. One zip: `TrainerZip.zip`.
 
-<p align="center">
-  <img src="https://playtrainerzip.com/media/banners/robrun-hero.jpg" alt="ROB RUN trainer overlay" width="720">
-</p>
+![ROB RUN trainer overlay](https://playtrainerzip.com/media/banners/robrun-hero.jpg)
 
 **[Open the ROB RUN trainer card](https://playtrainerzip.com/rob-run-trainer)** ·
 [Download TrainerZip.zip](https://playtrainerzip.com/trainerlauncher/rob-run-trainer)
@@ -25,7 +23,7 @@ This repo is the public note for the ROB RUN slot. The launcher and overlay live
 1. Start **ROB RUN** on PC.
 2. Download **TrainerZip.zip** from the [card](https://playtrainerzip.com/rob-run-trainer).
 3. Run **TrainerZip.exe**, pick ROB RUN, press **Play**.
-4. Toggle options in the overlay (numpad keys below).
+4. Toggle options in the overlay (hotkeys below).
 
 Grey toggles = the game was not running before Play.  
 Defender may flag the zip (memory attach looks like an injector). Match the SHA-256 on the card, then decide about an exclusion.
